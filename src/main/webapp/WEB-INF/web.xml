@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee
+                             https://jakarta.ee/xml/ns/jakartaee/web-app_5_0.xsd"
+         version="5.0">
+
+    <display-name>AgriLink</display-name>
+
+    <!-- Welcome file -->
+    <welcome-file-list>
+        <welcome-file>jsp/login.jsp</welcome-file>
+    </welcome-file-list>
+    
+    <context-param>
+  <param-name>OPENWEATHER_API_KEY</param-name>
+  <param-value>45bc2aea01031a8208f97e5104294b3d</param-value>
+</context-param>
+    
+   <context-param>
+    <param-name>GEMINI_API_KEY</param-name>
+    <param-value>AIzaSyA4eQDYMqf5WjYYHrddygPENhwEmBsObjA</param-value>
+</context-param>
+
+    
+
+</web-app>
