@@ -2,7 +2,7 @@
  
  <%@ page contentType="text/html;charset=UTF-8" language="java" %>
 <%
-    com.agrilink.model.User loggedUser = (com.agrilink.model.User) session.getAttribute("user");
+    com.harvesthub.model.User loggedUser = (com.harvesthub.model.User) session.getAttribute("user");
     String role = (loggedUser != null) ? loggedUser.getRole() : "";
 %>
 <!DOCTYPE html>

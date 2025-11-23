@@ -24,9 +24,9 @@
         <property name="hibernate.hbm2ddl.auto">update</property>
 
         <!-- Entity class mappings -->
-        <mapping class="com.agrilink.model.User"/>
-        <mapping class="com.agrilink.model.Crop"/>
-        <mapping class="com.agrilink.model.Disease"/>
+        <mapping class="com.harvesthub.model.User"/>
+        <mapping class="com.harvesthub.model.Crop"/>
+        <mapping class="com.harvesthub.model.Disease"/>
         
         
 

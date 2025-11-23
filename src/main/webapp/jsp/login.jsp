@@ -2,7 +2,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>AgriLink | Login</title>
+    <title>HarvestHub | Login</title>
     <style>
         body {
             margin: 0;
@@ -57,7 +57,7 @@
 </head>
 <body>
     <div class="login-container">
-        <h1>AgriLink Login</h1>
+        <h1>HarvestHub Login</h1>
         <form action="${pageContext.request.contextPath}/login" method="post">
             <input type="email" name="email" placeholder="Enter your email" required><br>
             <input type="password" name="password" placeholder="Enter your password" required><br>

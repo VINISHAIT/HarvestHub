@@ -6,8 +6,8 @@
 
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>com.agrilink</groupId>
-    <artifactId>AgriLink</artifactId>
+    <groupId>com.harvestHub</groupId>
+    <artifactId>HarvestHub</artifactId>
     <version>1.0.0</version>
     <packaging>war</packaging>
 

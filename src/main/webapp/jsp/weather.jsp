@@ -1,5 +1,5 @@
 <%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8"%>
-<%@ page import="com.agrilink.model.Weather" %>
+<%@ page import="com.harvesthub.model.Weather" %>
 <%
     Weather w = (Weather) request.getAttribute("weather");
     String error = (String) request.getAttribute("error");
